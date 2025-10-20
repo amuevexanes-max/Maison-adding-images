@@ -1,0 +1,25 @@
+{
+  "brand": "MAISON",
+  "cart": "Kikapu",
+  "login": "Ingia",
+  "loggedIn": "Logged In",
+  "logout": "Toka",
+  "signUp": "Jisajili",
+  "my": "Yangu",
+  "myAccount": "Akaunti Yangu",
+  "orderHistory": "Order History",
+  "shippingAddresses": "Shipping Addresses",
+  "help": "Help",
+  "language": {
+    "english": "English — EN",
+    "swahili": "Swahili — SW",
+    "spanish": "Español — ES",
+    "german": "Deutsch — DE"
+  },
+  "currency": {
+    "usd": "USD$",
+    "kes": "KES",
+    "eur": "EUR€",
+    "gbp": "GBP£"
+  }
+}
